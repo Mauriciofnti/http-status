@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-emerald-100 via-emerald-900 to-emerald-300 min-h-screen;
+  }
+}
+
+@layer components {
+  .status-card {
+    @apply bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 cursor-pointer overflow-hidden border-l-4;
+  }
+  
+  .status-card:hover {
+    @apply transform -translate-y-2;
+  }
+  
+  .btn-filtro {
+    @apply px-4 py-2 rounded-full font-medium transition-all duration-300 border-2;
+  }
+  
+  .btn-filtro:hover {
+    @apply transform -translate-y-1 shadow-lg;
+  }
+}
