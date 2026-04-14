@@ -20,7 +20,7 @@
     <!-- Footer -->
     <footer class="bg-gray-800 text-white mt-16 py-6">
       <div class="container mx-auto px-4 text-center">
-        <p>© {{ Date.now().Date }} - Guia de Status HTTP | Desenvolvido com Vue.js + Tailwind CSS</p>
+        <p>© Guia de Status HTTP | Desenvolvido com Vue.js + Tailwind CSS</p>
       </div>
     </footer>
   </div>
